@@ -1,0 +1,4 @@
+"arquivo","bandas","tipo","res_m","linhas","colunas","min_b1","max_b1","epsg","crs","largura_m","altura_m","tamanho_mb","papel"
+"SF-23-Y-C-VI-1-NO-A.tif",3,"INT1U",0.25,19262,27303,0,255,"31983","SIRGAS 2000 / UTM zone 23S",6825.8,4815.5,2059.3,"ortofoto"
+"SF-23-Y-C-VI-2-NO-C_OM.tif",3,"INT1U",0.45,12222,15556,0,255,"31983","SIRGAS 2000 / UTM zone 23S",7000.2,5499.9,544,"ortofoto"
+"SF-23-Y-C-VI-2-NO-D_OM.tif",3,"INT1U",0.45,12222,15556,0,255,"31983","SIRGAS 2000 / UTM zone 23S",7000.2,5499.9,544,"ortofoto"
